@@ -1,0 +1,4 @@
+interface:
+  display_name: "用 Skill 管理 Skill"
+  short_description: "按场景管理 Skill，跨客户端共享，在运行时补齐新增工具"
+  default_prompt: "请用 $skill-manager 整理本地 Skill。首次先扫描分类再问我常用哪些，以后按已同意的范围补齐共享。"
